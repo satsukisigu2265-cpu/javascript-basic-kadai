@@ -1,9 +1,13 @@
 
 // 変数の宣言
 let weit;
-weit='68';
+weit=68;
 
 let height;
-height='1.7';
+height=1.7;
 
-console.log(weit/(height*height));
+// bmi
+let bmi=(weit/(height*height));
+
+// 出力
+console.log(bmi);
